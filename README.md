@@ -13,7 +13,7 @@ TaskPilot is a clean and efficient web-based task management application designe
 To use TaskPilot on your local machine:
 1. Clone this repository: git clone https://github.com/mohini-aggarwal/taskpilot.git
 2. Navigate to the folder: cd taskpilot
-3. Open "index.html" in your browser.(No installation or setup is required beyond a web browser.)
+3. Open `index.html` in your browser.(No installation or setup is required beyond a web browser.)
 
 # License:
 MIT
